@@ -166,9 +166,13 @@ A document-processing API for extracting text from images using OCR and image pr
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=omkar-pangavhane&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=omkar-pangavhane&layout=compact&theme=tokyonight&hide_border=true" />
+  <img
+    src="https://streak-stats.demolab.com?user=omkar-pangavhane&theme=tokyonight&hide_border=true"
+    alt="GitHub Contribution Streak"
+    width="70%"
+  />
 </p>
+
 
 <p align="center">
   <img width="70%" src="https://streak-stats.demolab.com?user=omkar-pangavhane&theme=tokyonight&hide_border=true" />
