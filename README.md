@@ -172,12 +172,6 @@ A document-processing API for extracting text from images using OCR and image pr
     width="70%"
   />
 </p>
-
-
-<p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=omkar-pangavhane&theme=tokyonight&hide_border=true" />
-</p>
-
 ---
 
 ## 🏆 Certifications
